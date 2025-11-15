@@ -1,0 +1,134 @@
+You are a senior UI/UX designer and frontend engineer.
+Your task is to redesign the Rimigo landing page (https://rimigo.com
+) and generate a clean, responsive, production-ready frontend codebase.
+
+🎯 Goal
+
+Create a beautiful, accessible, responsive, modern landing page redesign for Rimigo as a travel-experience platform.
+
+🧭 Follow This Brief
+
+Deliver a redesigned landing page where a traveler arriving at Rimigo immediately understands:
+
+What Rimigo offers
+
+How to find destinations and experiences
+
+How to use the search bar
+
+Why Rimigo is trustworthy
+
+🖌️ Design Requirements
+
+Desktop-first responsive layout
+
+Big hero section
+
+Strong headline + subheadline
+
+Travel-themed background (image or gradient)
+
+Prominent CTA ("Explore Experiences")
+
+Search Bar (Destination • Dates • Guests)
+
+Experience section
+
+4–6 featured experiences as cards
+
+Each card: image, title, short description, rating
+
+Why Rimigo section
+
+3–4 icon+text benefits
+
+Footer with sitemap + social links
+
+🏗️ Technical Requirements
+
+Stack: React + Vite + Tailwind CSS
+
+Clean and modular folder structure:
+
+src/
+  components/
+  pages/
+  assets/
+  styles/
+  utils/
+
+
+Coding best practices:
+
+Semantic HTML (header, main, section, footer)
+
+Accessible components (labels, ARIA, focus styles)
+
+Reusable components
+
+Modern design
+
+Mobile responsiveness
+
+Include:
+
+ESLint + Prettier config
+
+Sample README.md
+
+Deployment-ready (Vercel/Netlify)
+
+Clean UI animations (Framer Motion optional)
+
+🚀 Deliverables to generate
+
+Complete project structure
+
+Full code for all components
+
+Hero section with search bar
+
+Featured card grid
+
+Footer
+
+Responsive styling
+
+Instructions to deploy
+
+README.md
+
+📝 Tone & Style
+
+Minimalistic
+
+Modern
+
+Travel aesthetic (Japan / Airbnb / SaltInOurHair inspiration)
+
+Soft shadows, rounded corners
+
+Big typography
+
+Smooth hover animations
+
+📌 Output Format
+
+Generate in this exact order:
+
+Project folder structure
+
+All component files (clearly separated)
+
+Styles (Tailwind setup)
+
+App.tsx & main.tsx
+
+package.json scripts
+
+README.md
+
+How to deploy (Vercel)
+
+Write clean, readable code.
+Follow accessibility standards (labels, focus-visible, alt text, ARIA roles).
